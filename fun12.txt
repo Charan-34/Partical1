@@ -1,0 +1,2 @@
+Fun directory is created and fruits name apple orange 
+banana grapes 
